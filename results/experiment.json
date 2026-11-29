@@ -1,0 +1,546 @@
+{
+ "runs": [
+  {
+   "settings": {
+    "per_profile": 60,
+    "cold_per_profile": 20,
+    "n_sessions": 10,
+    "train_sessions": 8,
+    "epsilon": 0.2,
+    "seed": 1
+   },
+   "data": {
+    "users": 300,
+    "impressions": 15000,
+    "train_rows": 12000,
+    "positive_rate": 0.161,
+    "explored_share": 0.041
+   },
+   "logged_auc": {
+    "resume similarity": 0.539,
+    "logreg": 0.809,
+    "gbdt": 0.764
+   },
+   "returning_users": {
+    "resume similarity (today)": {
+     "ndcg@5": 0.126,
+     "recall@5": 0.158,
+     "users": 272
+    },
+    "popularity": {
+     "ndcg@5": 0.271,
+     "recall@5": 0.333,
+     "users": 272
+    },
+    "logreg": {
+     "ndcg@5": 0.564,
+     "recall@5": 0.634,
+     "users": 272
+    },
+    "gbdt": {
+     "ndcg@5": 0.381,
+     "recall@5": 0.455,
+     "users": 272
+    },
+    "oracle (upper bound)": {
+     "ndcg@5": 1.0,
+     "recall@5": 1.0,
+     "users": 272
+    }
+   },
+   "new_users": {
+    "resume similarity (today)": {
+     "ndcg@5": 0.272,
+     "recall@5": 0.38,
+     "users": 97
+    },
+    "popularity": {
+     "ndcg@5": 0.476,
+     "recall@5": 0.632,
+     "users": 97
+    },
+    "logreg": {
+     "ndcg@5": 0.521,
+     "recall@5": 0.662,
+     "users": 97
+    },
+    "gbdt": {
+     "ndcg@5": 0.409,
+     "recall@5": 0.537,
+     "users": 97
+    },
+    "oracle (upper bound)": {
+     "ndcg@5": 1.0,
+     "recall@5": 1.0,
+     "users": 97
+    }
+   },
+   "logreg_coefficients": {
+    "sim_resume": 0.09,
+    "sim_pos_max": -0.834,
+    "sim_pos_mean": 1.98,
+    "sim_neg_max": -0.209,
+    "has_history": -1.007,
+    "is_senior": -0.673,
+    "is_student_level": 0.182,
+    "level_match": 0.071,
+    "location_match": 0.339,
+    "company_pos": 0.197,
+    "popularity": 0.214,
+    "position": -0.505
+   }
+  },
+  {
+   "settings": {
+    "per_profile": 60,
+    "cold_per_profile": 20,
+    "n_sessions": 10,
+    "train_sessions": 8,
+    "epsilon": 0.2,
+    "seed": 2
+   },
+   "data": {
+    "users": 300,
+    "impressions": 15000,
+    "train_rows": 12000,
+    "positive_rate": 0.166,
+    "explored_share": 0.042
+   },
+   "logged_auc": {
+    "resume similarity": 0.533,
+    "logreg": 0.82,
+    "gbdt": 0.758
+   },
+   "returning_users": {
+    "resume similarity (today)": {
+     "ndcg@5": 0.113,
+     "recall@5": 0.151,
+     "users": 267
+    },
+    "popularity": {
+     "ndcg@5": 0.313,
+     "recall@5": 0.353,
+     "users": 267
+    },
+    "logreg": {
+     "ndcg@5": 0.591,
+     "recall@5": 0.667,
+     "users": 267
+    },
+    "gbdt": {
+     "ndcg@5": 0.462,
+     "recall@5": 0.534,
+     "users": 267
+    },
+    "oracle (upper bound)": {
+     "ndcg@5": 1.0,
+     "recall@5": 1.0,
+     "users": 267
+    }
+   },
+   "new_users": {
+    "resume similarity (today)": {
+     "ndcg@5": 0.278,
+     "recall@5": 0.385,
+     "users": 89
+    },
+    "popularity": {
+     "ndcg@5": 0.515,
+     "recall@5": 0.639,
+     "users": 89
+    },
+    "logreg": {
+     "ndcg@5": 0.579,
+     "recall@5": 0.716,
+     "users": 89
+    },
+    "gbdt": {
+     "ndcg@5": 0.428,
+     "recall@5": 0.525,
+     "users": 89
+    },
+    "oracle (upper bound)": {
+     "ndcg@5": 1.0,
+     "recall@5": 1.0,
+     "users": 89
+    }
+   },
+   "logreg_coefficients": {
+    "sim_resume": 0.068,
+    "sim_pos_max": -0.086,
+    "sim_pos_mean": 1.712,
+    "sim_neg_max": -0.198,
+    "has_history": -1.484,
+    "is_senior": -0.605,
+    "is_student_level": 0.168,
+    "level_match": 0.065,
+    "location_match": 0.353,
+    "company_pos": 0.151,
+    "popularity": 0.257,
+    "position": -0.548
+   }
+  },
+  {
+   "settings": {
+    "per_profile": 60,
+    "cold_per_profile": 20,
+    "n_sessions": 10,
+    "train_sessions": 8,
+    "epsilon": 0.2,
+    "seed": 3
+   },
+   "data": {
+    "users": 300,
+    "impressions": 15000,
+    "train_rows": 12000,
+    "positive_rate": 0.169,
+    "explored_share": 0.039
+   },
+   "logged_auc": {
+    "resume similarity": 0.529,
+    "logreg": 0.825,
+    "gbdt": 0.761
+   },
+   "returning_users": {
+    "resume similarity (today)": {
+     "ndcg@5": 0.125,
+     "recall@5": 0.158,
+     "users": 267
+    },
+    "popularity": {
+     "ndcg@5": 0.313,
+     "recall@5": 0.393,
+     "users": 267
+    },
+    "logreg": {
+     "ndcg@5": 0.562,
+     "recall@5": 0.647,
+     "users": 267
+    },
+    "gbdt": {
+     "ndcg@5": 0.477,
+     "recall@5": 0.576,
+     "users": 267
+    },
+    "oracle (upper bound)": {
+     "ndcg@5": 1.0,
+     "recall@5": 1.0,
+     "users": 267
+    }
+   },
+   "new_users": {
+    "resume similarity (today)": {
+     "ndcg@5": 0.28,
+     "recall@5": 0.383,
+     "users": 95
+    },
+    "popularity": {
+     "ndcg@5": 0.487,
+     "recall@5": 0.669,
+     "users": 95
+    },
+    "logreg": {
+     "ndcg@5": 0.565,
+     "recall@5": 0.744,
+     "users": 95
+    },
+    "gbdt": {
+     "ndcg@5": 0.452,
+     "recall@5": 0.543,
+     "users": 95
+    },
+    "oracle (upper bound)": {
+     "ndcg@5": 1.0,
+     "recall@5": 1.0,
+     "users": 95
+    }
+   },
+   "logreg_coefficients": {
+    "sim_resume": 0.125,
+    "sim_pos_max": -0.56,
+    "sim_pos_mean": 1.927,
+    "sim_neg_max": -0.231,
+    "has_history": -1.214,
+    "is_senior": -0.724,
+    "is_student_level": 0.244,
+    "level_match": 0.021,
+    "location_match": 0.375,
+    "company_pos": 0.166,
+    "popularity": 0.177,
+    "position": -0.552
+   }
+  }
+ ],
+ "no_exploration": [
+  {
+   "settings": {
+    "per_profile": 60,
+    "cold_per_profile": 20,
+    "n_sessions": 10,
+    "train_sessions": 8,
+    "epsilon": 0.0,
+    "seed": 1
+   },
+   "data": {
+    "users": 300,
+    "impressions": 15000,
+    "train_rows": 12000,
+    "positive_rate": 0.16,
+    "explored_share": 0.0
+   },
+   "logged_auc": {
+    "resume similarity": 0.516,
+    "logreg": 0.825,
+    "gbdt": 0.787
+   },
+   "returning_users": {
+    "resume similarity (today)": {
+     "ndcg@5": 0.102,
+     "recall@5": 0.136,
+     "users": 270
+    },
+    "popularity": {
+     "ndcg@5": 0.253,
+     "recall@5": 0.28,
+     "users": 270
+    },
+    "logreg": {
+     "ndcg@5": 0.569,
+     "recall@5": 0.64,
+     "users": 270
+    },
+    "gbdt": {
+     "ndcg@5": 0.49,
+     "recall@5": 0.57,
+     "users": 270
+    },
+    "oracle (upper bound)": {
+     "ndcg@5": 1.0,
+     "recall@5": 1.0,
+     "users": 270
+    }
+   },
+   "new_users": {
+    "resume similarity (today)": {
+     "ndcg@5": 0.272,
+     "recall@5": 0.38,
+     "users": 97
+    },
+    "popularity": {
+     "ndcg@5": 0.448,
+     "recall@5": 0.617,
+     "users": 97
+    },
+    "logreg": {
+     "ndcg@5": 0.495,
+     "recall@5": 0.636,
+     "users": 97
+    },
+    "gbdt": {
+     "ndcg@5": 0.409,
+     "recall@5": 0.512,
+     "users": 97
+    },
+    "oracle (upper bound)": {
+     "ndcg@5": 1.0,
+     "recall@5": 1.0,
+     "users": 97
+    }
+   },
+   "logreg_coefficients": {
+    "sim_resume": 0.025,
+    "sim_pos_max": -0.482,
+    "sim_pos_mean": 2.115,
+    "sim_neg_max": -0.19,
+    "has_history": -1.496,
+    "is_senior": -0.659,
+    "is_student_level": 0.124,
+    "level_match": 0.066,
+    "location_match": 0.317,
+    "company_pos": 0.133,
+    "popularity": 0.316,
+    "position": -0.386
+   }
+  },
+  {
+   "settings": {
+    "per_profile": 60,
+    "cold_per_profile": 20,
+    "n_sessions": 10,
+    "train_sessions": 8,
+    "epsilon": 0.0,
+    "seed": 2
+   },
+   "data": {
+    "users": 300,
+    "impressions": 15000,
+    "train_rows": 12000,
+    "positive_rate": 0.162,
+    "explored_share": 0.0
+   },
+   "logged_auc": {
+    "resume similarity": 0.553,
+    "logreg": 0.818,
+    "gbdt": 0.755
+   },
+   "returning_users": {
+    "resume similarity (today)": {
+     "ndcg@5": 0.082,
+     "recall@5": 0.124,
+     "users": 265
+    },
+    "popularity": {
+     "ndcg@5": 0.252,
+     "recall@5": 0.292,
+     "users": 265
+    },
+    "logreg": {
+     "ndcg@5": 0.558,
+     "recall@5": 0.65,
+     "users": 265
+    },
+    "gbdt": {
+     "ndcg@5": 0.327,
+     "recall@5": 0.416,
+     "users": 265
+    },
+    "oracle (upper bound)": {
+     "ndcg@5": 1.0,
+     "recall@5": 1.0,
+     "users": 265
+    }
+   },
+   "new_users": {
+    "resume similarity (today)": {
+     "ndcg@5": 0.278,
+     "recall@5": 0.385,
+     "users": 89
+    },
+    "popularity": {
+     "ndcg@5": 0.498,
+     "recall@5": 0.612,
+     "users": 89
+    },
+    "logreg": {
+     "ndcg@5": 0.526,
+     "recall@5": 0.668,
+     "users": 89
+    },
+    "gbdt": {
+     "ndcg@5": 0.456,
+     "recall@5": 0.524,
+     "users": 89
+    },
+    "oracle (upper bound)": {
+     "ndcg@5": 1.0,
+     "recall@5": 1.0,
+     "users": 89
+    }
+   },
+   "logreg_coefficients": {
+    "sim_resume": 0.068,
+    "sim_pos_max": -0.527,
+    "sim_pos_mean": 1.795,
+    "sim_neg_max": -0.207,
+    "has_history": -1.133,
+    "is_senior": -0.573,
+    "is_student_level": 0.157,
+    "level_match": 0.036,
+    "location_match": 0.352,
+    "company_pos": 0.21,
+    "popularity": 0.353,
+    "position": -0.368
+   }
+  },
+  {
+   "settings": {
+    "per_profile": 60,
+    "cold_per_profile": 20,
+    "n_sessions": 10,
+    "train_sessions": 8,
+    "epsilon": 0.0,
+    "seed": 3
+   },
+   "data": {
+    "users": 300,
+    "impressions": 15000,
+    "train_rows": 12000,
+    "positive_rate": 0.166,
+    "explored_share": 0.0
+   },
+   "logged_auc": {
+    "resume similarity": 0.548,
+    "logreg": 0.82,
+    "gbdt": 0.759
+   },
+   "returning_users": {
+    "resume similarity (today)": {
+     "ndcg@5": 0.09,
+     "recall@5": 0.121,
+     "users": 264
+    },
+    "popularity": {
+     "ndcg@5": 0.245,
+     "recall@5": 0.299,
+     "users": 264
+    },
+    "logreg": {
+     "ndcg@5": 0.533,
+     "recall@5": 0.62,
+     "users": 264
+    },
+    "gbdt": {
+     "ndcg@5": 0.422,
+     "recall@5": 0.53,
+     "users": 264
+    },
+    "oracle (upper bound)": {
+     "ndcg@5": 1.0,
+     "recall@5": 1.0,
+     "users": 264
+    }
+   },
+   "new_users": {
+    "resume similarity (today)": {
+     "ndcg@5": 0.28,
+     "recall@5": 0.383,
+     "users": 95
+    },
+    "popularity": {
+     "ndcg@5": 0.464,
+     "recall@5": 0.645,
+     "users": 95
+    },
+    "logreg": {
+     "ndcg@5": 0.547,
+     "recall@5": 0.726,
+     "users": 95
+    },
+    "gbdt": {
+     "ndcg@5": 0.367,
+     "recall@5": 0.494,
+     "users": 95
+    },
+    "oracle (upper bound)": {
+     "ndcg@5": 1.0,
+     "recall@5": 1.0,
+     "users": 95
+    }
+   },
+   "logreg_coefficients": {
+    "sim_resume": 0.087,
+    "sim_pos_max": -0.681,
+    "sim_pos_mean": 1.78,
+    "sim_neg_max": -0.184,
+    "has_history": -0.945,
+    "is_senior": -0.645,
+    "is_student_level": 0.129,
+    "level_match": 0.083,
+    "location_match": 0.401,
+    "company_pos": 0.176,
+    "popularity": 0.294,
+    "position": -0.379
+   }
+  }
+ ]
+}
